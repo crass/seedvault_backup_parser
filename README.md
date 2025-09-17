@@ -54,7 +54,7 @@ cp decrypted/kv/com.android.providers.settings/wifinewconfig.d2lmaV9uZXdfY29uZml
 # create a fake .backup.metadata file (based on real one?), change token to 1234
 # example file shown below
 
-# you know should have the following directory sturcture:
+# you know should have the following directory structure:
 #   toencrypt/.backup.metadata
 #   toencrypt/kv/com.android.providers.settings/wifinewconfig.d2lmaV9uZXdfY29uZmln
 #   toencrypt/kv/@pm@/com.android.providers.settings.Y29tLmFuZHJvaWQucHJvdmlkZXJzLnNldHRpbmdz
